@@ -1,0 +1,133 @@
+{
+  "site": {
+    "email": "hello@sharlenaugc.com",
+    "socials": [
+      {
+        "label": "Instagram",
+        "url": ""
+      },
+      {
+        "label": "TikTok",
+        "url": ""
+      },
+      {
+        "label": "YouTube",
+        "url": ""
+      }
+    ]
+  },
+  "photos": [
+    {
+      "src": "media/photos/interior-natural-light.jpg",
+      "width": 1400,
+      "height": 1052,
+      "category": "Interior",
+      "tag": "Interior · Natural Light",
+      "caption": "A quiet corner to slow down in",
+      "alt": "A hotel room in soft window light, with an unmade white bed, a reading chair with a red pillow, and carved wooden panels above the headboard"
+    },
+    {
+      "src": "media/photos/exterior-golden-hour.jpg",
+      "width": 1400,
+      "height": 934,
+      "category": "Exterior",
+      "tag": "Exterior · Golden Hour",
+      "caption": "Last light in the desert",
+      "alt": "View from the back of an open-air desert jeep at golden hour, looking out over saguaro cactus and desert scrub"
+    },
+    {
+      "src": "media/photos/detail-still-life.jpg",
+      "width": 1400,
+      "height": 934,
+      "category": "Detail",
+      "tag": "Detail · Still Life",
+      "caption": "Breakfast, shared and unhurried",
+      "alt": "Overhead view of a shared breakfast table with waffles, pancakes, fresh fruit, toast, and orange juice as a tattooed hand reaches for a plate"
+    },
+    {
+      "src": "media/photos/city-evening.jpg",
+      "width": 1050,
+      "height": 1400,
+      "category": "Destination",
+      "tag": "Surroundings · Destination",
+      "caption": "A city settling into evening",
+      "alt": "A city skyline glowing at dusk under a soft lavender sky, seen from a hillside above rows of houses"
+    },
+    {
+      "src": "media/photos/in-transit.jpg",
+      "width": 933,
+      "height": 1400,
+      "category": "In Transit",
+      "tag": "In Transit · The Road There",
+      "caption": "It's always a delight to look back",
+      "alt": "A car side mirror reflecting the road behind, framed by yellow autumn trees and mountains"
+    },
+    {
+      "src": "media/photos/wildlife-grizzly.jpg",
+      "width": 933,
+      "height": 1400,
+      "category": "Wildlife",
+      "tag": "Surroundings · Wildlife",
+      "caption": "A grizzly and a raven, close to the trail",
+      "alt": "A dark bear resting on mossy rocks in an autumn meadow while a raven flies overhead against misty mountains"
+    }
+  ],
+  "shortForm": [
+    {
+      "title": "Arrival at a Tucked-Away Stay",
+      "client": "Hospitality",
+      "poster": "media/photos/interior-natural-light.jpg",
+      "video": "",
+      "youtube": "",
+      "link": "",
+      "disclosure": ""
+    },
+    {
+      "title": "Golden Hour on the Trail",
+      "client": "Travel",
+      "poster": "media/photos/exterior-golden-hour.jpg",
+      "video": "",
+      "youtube": "",
+      "link": "",
+      "disclosure": ""
+    },
+    {
+      "title": "Breakfast, Unhurried",
+      "client": "Lifestyle",
+      "poster": "media/photos/detail-still-life.jpg",
+      "video": "",
+      "youtube": "",
+      "link": "",
+      "disclosure": ""
+    },
+    {
+      "title": "A City After Dark",
+      "client": "Destination",
+      "poster": "media/photos/city-evening.jpg",
+      "video": "",
+      "youtube": "",
+      "link": "",
+      "disclosure": ""
+    }
+  ],
+  "longForm": [
+    {
+      "title": "A Slow Weekend Getaway",
+      "client": "Hospitality",
+      "description": "A full walk-through of a stay, from arrival to the last quiet morning.",
+      "poster": "media/photos/city-evening.jpg",
+      "youtube": "",
+      "duration": "",
+      "disclosure": ""
+    },
+    {
+      "title": "Wild Places, Up Close",
+      "client": "Travel",
+      "description": "A trail story about patience, good light, and the neighbors you meet along the way.",
+      "poster": "media/photos/wildlife-grizzly.jpg",
+      "youtube": "",
+      "duration": "",
+      "disclosure": ""
+    }
+  ]
+}

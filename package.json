@@ -1,0 +1,12 @@
+{
+  "name": "sharlenaugc",
+  "private": true,
+  "description": "Portfolio site for sharlenaugc.com",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}

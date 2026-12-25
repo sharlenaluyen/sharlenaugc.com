@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sharlenaugc",
+  "compatibility_date": "2026-12-01",
+  // Static site only: Cloudflare serves everything in ./public, no server code.
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  },
+  // Attaches the Worker to your domain. Cloudflare creates the DNS records and certificate for you.
+  "routes": [
+    { "pattern": "sharlenaugc.com", "custom_domain": true },
+    { "pattern": "www.sharlenaugc.com", "custom_domain": true }
+  ]
+}
