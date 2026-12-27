@@ -1,6 +1,6 @@
 # sharlenaugc.com
 
-Portfolio site for Sharlena Luyen: photography, short-form video, and long-form video.
+Portfolio site for Sharlena Does UGC: photography, short-form video, and long-form video.
 It is a plain static site (HTML, CSS, and JavaScript, no build step) hosted on Cloudflare.
 
 ## Preview Locally

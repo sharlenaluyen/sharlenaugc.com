@@ -1,5 +1,5 @@
 /* ==========================================================
-   Sharlena Luyen · UGC Portfolio
+   Sharlena Does UGC · UGC Portfolio
    Brand: Soft, Bright & True (see UGC Brand Guidelines)
    ========================================================== */
 
@@ -474,5 +474,7 @@ button.intro__media:hover .play { transform: scale(1.12); background: var(--peri
 @media (max-width: 480px) {
   .tab { padding: 10px 12px; font-size: 11px; letter-spacing: .08em; }
   .tab__count { display: none; }
-  .nav__brand { font-size: 12px; letter-spacing: .16em; }
+  .nav, .nav.is-scrolled { padding-inline: 14px; gap: 10px; }
+  .nav__brand { font-size: 11px; letter-spacing: .06em; white-space: nowrap; }
+  .nav__links a.nav__cta { font-size: 10px !important; letter-spacing: .04em; padding: 9px 11px !important; }
 }
