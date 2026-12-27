@@ -1,6 +1,16 @@
 {
   "site": {
-    "email": "hello@sharlenaugc.com",
+    "emailUser": "hello",
+    "emailDomain": "sharlenaugc.com",
+    "booking": "https://calendly.com/sharlena/personal-meeting",
+    "intro": {
+      "youtube": "",
+      "video": "",
+      "poster": "",
+      "vertical": false,
+      "title": "",
+      "text": ""
+    },
     "socials": [
       {
         "label": "Instagram",

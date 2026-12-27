@@ -23,11 +23,17 @@ records and HTTPS certificate on the first deploy. If the domain already has DNS
 for the root or `www` (for example, a parking page), delete them in the Cloudflare
 dashboard first, or the deploy will report a conflict.
 
-### Optional: Deploy Automatically From GitHub
+### Automatic Deploys From GitHub
 
-Push this repo to GitHub, then in the Cloudflare dashboard go to
-**Workers & Pages → Create → Import a repository**, pick the repo, and set the deploy
-command to `npx wrangler deploy`. Every push to `main` then updates the live site.
+`.github/workflows/deploy.yml` deploys the site every time you push to `main` on GitHub.
+It needs two repository secrets (GitHub repo → **Settings → Secrets and variables → Actions**):
+
+- `CLOUDFLARE_API_TOKEN`: create one in the Cloudflare dashboard under
+  **My Profile → API Tokens → Create Token**, using the **Edit Cloudflare Workers** template.
+- `CLOUDFLARE_ACCOUNT_ID`: shown on the right side of the Cloudflare dashboard's
+  **Workers & Pages** overview.
+
+You can also rerun a deploy by hand from the repo's **Actions** tab.
 
 ## Updating the Portfolio
 
@@ -73,9 +79,24 @@ play, which keeps the page fast.
 
 ### Email and Social Links
 
-Edit `site.email` and the `site.socials` URLs at the top of the JSON. A social link with
-an empty `url` is hidden. To receive mail at `hello@sharlenaugc.com`, turn on
+The email address is split into `site.emailUser` (`hello`) and `site.emailDomain`
+(`sharlenaugc.com`). The page puts them together in the browser, so the full address
+never appears in the HTML or JSON where spam bots look for it. Keep it split when you edit it.
+
+`site.booking` is the Calendly link; leave it empty to hide the Book a Call line. A social
+link with an empty `url` is hidden. To receive mail at `hello@sharlenaugc.com`, turn on
 **Email Routing** for the domain in Cloudflare and forward it to your inbox.
+
+### Intro Video
+
+The "Meet Sharlena" spot at the top of the About section shows a Coming Soon placeholder
+until you fill in **one** of these under `site.intro`:
+
+- `youtube`: a YouTube video ID (lightweight: the player loads only on click)
+- `video`: an MP4 you host, e.g. `media/videos/intro.mp4` (keep it under 25 MB)
+
+Optional: `poster` (a cover image), `vertical: true` for a 9:16 selfie-style video,
+and `title` / `text` to change the heading and line beside it.
 
 ## Brand Notes
 

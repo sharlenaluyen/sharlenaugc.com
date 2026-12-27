@@ -309,6 +309,30 @@
     });
   }
 
+  /* ---------------- intro video ---------------- */
+  function renderIntro(intro = {}) {
+    const frame = $('#intro-frame');
+    if (intro.title) $('#intro-title').textContent = intro.title;
+    if (intro.text) $('#intro-text').textContent = intro.text;
+    frame.classList.toggle('is-vertical', !!intro.vertical);
+    const title = intro.title || 'Meet Sharlena';
+    const poster = intro.poster || (intro.youtube ? ytThumb(intro.youtube) : '');
+    if (intro.video) {
+      frame.innerHTML = `<video class="intro__media" src="${esc(intro.video)}" ${poster ? `poster="${esc(poster)}"` : ''}
+        controls playsinline preload="metadata" aria-label="${esc(title)}"></video>`;
+    } else if (intro.youtube) {
+      frame.innerHTML = `<button class="intro__media" type="button" aria-label="Play video: ${esc(title)}">
+        ${poster ? `<img src="${esc(poster)}" alt="" loading="lazy" decoding="async">` : ''}
+        <span class="play" aria-hidden="true"></span></button>`;
+      $('button', frame).addEventListener('click', () => {
+        frame.innerHTML = `<div class="intro__media"><iframe src="${ytEmbed(intro.youtube)}" title="${esc(title)}"
+          allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>`;
+      });
+    } else if (poster) {
+      $('.intro__media', frame).insertAdjacentHTML('afterbegin', `<img src="${esc(poster)}" alt="" loading="lazy" decoding="async">`);
+    }
+  }
+
   /* ---------------- tabs ---------------- */
   const tabs = $$('.tab');
   const ink = $('.tabs__ink');
@@ -354,10 +378,19 @@
   addEventListener('hashchange', fromHash);
 
   /* ---------------- contact ---------------- */
+  // The address is stored in two parts and only put together here in the browser,
+  // so bots that read the raw HTML or JSON never see a complete email address.
   function renderContact(site = {}) {
-    const email = site.email || '';
+    const email = site.emailUser && site.emailDomain ? `${site.emailUser}@${site.emailDomain}` : '';
     const link = $('#email-link');
-    link.href = `mailto:${email}?subject=${encodeURIComponent('Project inquiry')}`;
+    const mailto = `mailto:${email}?subject=${encodeURIComponent('Project inquiry')}`;
+    link.href = mailto;
+    const address = $('#email-address');
+    address.textContent = email;
+    address.href = mailto;
+    address.hidden = !email;
+    if (site.booking) $('#booking-link').href = site.booking;
+    else $('#call-line').hidden = true;
     $('#copy-email').addEventListener('click', async () => {
       try { await navigator.clipboard.writeText(email); toast('Email address copied'); }
       catch { toast(email); }
@@ -381,6 +414,7 @@
       renderReels(reels);
       renderFilms(films);
       renderContact(data.site);
+      renderIntro((data.site || {}).intro);
       moveInk($('.tab.is-active'));
       fromHash();
     })
