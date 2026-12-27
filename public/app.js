@@ -1,4 +1,4 @@
-/* Sharlena Luyen · UGC Portfolio
+/* Sharlena Does UGC · UGC Portfolio
    Renders the portfolio from content/portfolio.json and wires up the interactions. */
 (() => {
   'use strict';
